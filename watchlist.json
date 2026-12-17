@@ -6,12 +6,12 @@
       "chg": NaN,
       "sma20": NaN,
       "sma200": NaN,
-      "pe": 10.0,
-      "fpe": 3.65,
+      "pe": 10.73,
+      "fpe": 3.93,
       "peg": 0.0,
       "rsiD": 50,
-      "rsiW": 47,
-      "rsiM": 58
+      "rsiW": 50,
+      "rsiM": 60
     },
     {
       "sym": "SNDK",
@@ -19,12 +19,12 @@
       "chg": NaN,
       "sma20": NaN,
       "sma200": NaN,
-      "pe": 5.26,
-      "fpe": 2.32,
+      "pe": 5.88,
+      "fpe": 2.59,
       "peg": 0.0,
-      "rsiD": 39,
-      "rsiW": 37,
-      "rsiM": 48
+      "rsiD": 37,
+      "rsiW": 39,
+      "rsiM": 49
     },
     {
       "sym": "TSM",
@@ -32,12 +32,12 @@
       "chg": NaN,
       "sma20": NaN,
       "sma200": NaN,
-      "pe": 20.94,
-      "fpe": 13.55,
+      "pe": 21.99,
+      "fpe": 14.23,
       "peg": 0.0,
-      "rsiD": 38,
-      "rsiW": 37,
-      "rsiM": 51
+      "rsiD": 36,
+      "rsiW": 39,
+      "rsiM": 53
     },
     {
       "sym": "SMH",
@@ -45,12 +45,12 @@
       "chg": NaN,
       "sma20": NaN,
       "sma200": NaN,
-      "pe": 22.11,
+      "pe": 28.11,
       "fpe": 0.0,
       "peg": 0.0,
-      "rsiD": 40,
-      "rsiW": 36,
-      "rsiM": 51
+      "rsiD": 39,
+      "rsiW": 39,
+      "rsiM": 53
     },
     {
       "sym": "ANET",
@@ -58,12 +58,12 @@
       "chg": NaN,
       "sma20": NaN,
       "sma200": NaN,
-      "pe": 51.07,
-      "fpe": 31.55,
+      "pe": 54.72,
+      "fpe": 33.81,
       "peg": 0.0,
-      "rsiD": 51,
-      "rsiW": 54,
-      "rsiM": 64
+      "rsiD": 52,
+      "rsiW": 57,
+      "rsiM": 66
     }
   ]
 }
