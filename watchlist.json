@@ -6,10 +6,10 @@
       "chg": NaN,
       "sma20": NaN,
       "sma200": NaN,
-      "pe": 6.98,
+      "pe": 7.19,
       "fpe": 3.75,
       "peg": 0.0,
-      "rsiD": 54,
+      "rsiD": 51,
       "rsiW": 48,
       "rsiM": 59
     },
@@ -19,10 +19,10 @@
       "chg": NaN,
       "sma20": NaN,
       "sma200": NaN,
-      "pe": 5.78,
-      "fpe": 2.44,
+      "pe": 5.84,
+      "fpe": 2.47,
       "peg": 0.0,
-      "rsiD": 45,
+      "rsiD": 42,
       "rsiW": 38,
       "rsiM": 49
     },
@@ -32,10 +32,10 @@
       "chg": NaN,
       "sma20": NaN,
       "sma200": NaN,
-      "pe": 22.49,
-      "fpe": 14.82,
+      "pe": 23.39,
+      "fpe": 14.94,
       "peg": 0.0,
-      "rsiD": 51,
+      "rsiD": 47,
       "rsiW": 43,
       "rsiM": 55
     },
@@ -45,12 +45,12 @@
       "chg": NaN,
       "sma20": NaN,
       "sma200": NaN,
-      "pe": 23.96,
+      "pe": 24.39,
       "fpe": 0.0,
       "peg": 0.0,
-      "rsiD": 53,
-      "rsiW": 42,
-      "rsiM": 54
+      "rsiD": 48,
+      "rsiW": 43,
+      "rsiM": 55
     },
     {
       "sym": "ANET",
@@ -58,12 +58,12 @@
       "chg": NaN,
       "sma20": NaN,
       "sma200": NaN,
-      "pe": 60.67,
-      "fpe": 37.31,
+      "pe": 62.15,
+      "fpe": 38.22,
       "peg": 0.0,
-      "rsiD": 70,
-      "rsiW": 63,
-      "rsiM": 70
+      "rsiD": 66,
+      "rsiW": 64,
+      "rsiM": 71
     }
   ]
 }
